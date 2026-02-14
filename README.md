@@ -3,15 +3,15 @@ It’s **professional, emotional, classy**, and perfectly suited for a simple HT
 
 ---
 
-# 🎂 A Birthday to Remember
+#  A valentine to Remember
 
-**A heartfelt interactive birthday experience built with HTML, CSS, and JavaScript — created to celebrate her special day through thoughtful design, gentle animations, and meaningful details.**
+**A heartfelt interactive valentine experience built with HTML, CSS, and JavaScript — created to celebrate her special day through thoughtful design, gentle animations, and meaningful details.**
 
 ---
 
 ## 💖 Project Overview
 
-This project is a small but meaningful birthday website created as a personal gift.
+This project is a small but meaningful valentine website created as a personal gift by anthony.
 
 Instead of something temporary, this was built to create a **moment** — something interactive, memorable, and made with intention. Every detail reflects care, patience, and the desire to make her feel special on her birthday.
 
@@ -89,6 +89,9 @@ Because some gifts are best expressed through effort rather than expense.
 
 This project is personal and heartfelt.
 Please respect its intention if you take inspiration from it.
+
+
+insta:anthony.xir
 
 ---
 
